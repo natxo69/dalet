@@ -1,0 +1,233 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.7px Arial; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.7px Arial; -webkit-text-stroke: #000000; min-height: 16.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">HTML</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="es"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;title&gt;Tutoriales DALET&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;style&gt;</span></p>
+<p class="p1"><span class="s1">        /* Estilos Generales */</span></p>
+<p class="p1"><span class="s1">        body {</span></p>
+<p class="p1"><span class="s1">            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;</span></p>
+<p class="p1"><span class="s1">            background-color: #f8f9fa;</span></p>
+<p class="p1"><span class="s1">            margin: 0;</span></p>
+<p class="p1"><span class="s1">            padding: 0;</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            justify-content: center;</span></p>
+<p class="p1"><span class="s1">            align-items: flex-start;</span></p>
+<p class="p1"><span class="s1">            min-height: 100vh;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Contenedor Principal */</span></p>
+<p class="p1"><span class="s1">        .card-container {</span></p>
+<p class="p1"><span class="s1">            width: 100%;</span></p>
+<p class="p1"><span class="s1">            max-width: 450px;</span></p>
+<p class="p1"><span class="s1">            background-color: #ffffff;</span></p>
+<p class="p1"><span class="s1">            box-shadow: 0 4px 15px rgba(0,0,0,0.1);</span></p>
+<p class="p1"><span class="s1">            min-height: 100vh;</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            flex-direction: column;</span></p>
+<p class="p1"><span class="s1">            position: relative;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Encabezado Azul */</span></p>
+<p class="p1"><span class="s1">        .header {</span></p>
+<p class="p1"><span class="s1">            background-color: #0b409c; /* Azul Azteca */</span></p>
+<p class="p1"><span class="s1">            height: 180px;</span></p>
+<p class="p1"><span class="s1">            position: relative;</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            justify-content: center;</span></p>
+<p class="p1"><span class="s1">            align-items: flex-end;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Contenedor del Logo (Efecto recorte blanco) */</span></p>
+<p class="p1"><span class="s1">        .logo-container {</span></p>
+<p class="p1"><span class="s1">            background-color: #ffffff;</span></p>
+<p class="p1"><span class="s1">            padding: 10px;</span></p>
+<p class="p1"><span class="s1">            border-radius: 50% 50% 0 0;</span></p>
+<p class="p1"><span class="s1">            position: absolute;</span></p>
+<p class="p1"><span class="s1">            bottom: -40px;</span></p>
+<p class="p1"><span class="s1">            width: 100px;</span></p>
+<p class="p1"><span class="s1">            height: 50px;</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            justify-content: center;</span></p>
+<p class="p1"><span class="s1">            align-items: center;</span></p>
+<p class="p1"><span class="s1">            box-shadow: 0 -4px 10px rgba(0,0,0,0.05);</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .logo-placeholder {</span></p>
+<p class="p1"><span class="s1">            width: 80px;</span></p>
+<p class="p1"><span class="s1">            height: auto;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Contenido de la lista */</span></p>
+<p class="p1"><span class="s1">        .content {</span></p>
+<p class="p1"><span class="s1">            margin-top: 60px;</span></p>
+<p class="p1"><span class="s1">            padding: 20px;</span></p>
+<p class="p1"><span class="s1">            text-align: center;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        h1 {</span></p>
+<p class="p1"><span class="s1">            font-size: 24px;</span></p>
+<p class="p1"><span class="s1">            color: #1a1a1a;</span></p>
+<p class="p1"><span class="s1">            margin-bottom: 5px;</span></p>
+<p class="p1"><span class="s1">            font-weight: 700;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .subtitle {</span></p>
+<p class="p1"><span class="s1">            color: #7a7a7a;</span></p>
+<p class="p1"><span class="s1">            font-size: 14px;</span></p>
+<p class="p1"><span class="s1">            margin-top: 0;</span></p>
+<p class="p1"><span class="s1">            margin-bottom: 30px;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Lista de Links Dinámicos */</span></p>
+<p class="p1"><span class="s1">        .links-list {</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            flex-direction: column;</span></p>
+<p class="p1"><span class="s1">            gap: 15px;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Botón / Link Individual */</span></p>
+<p class="p1"><span class="s1">        .link-item {</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            align-items: center;</span></p>
+<p class="p1"><span class="s1">            justify-content: space-between;</span></p>
+<p class="p1"><span class="s1">            background-color: #ffffff;</span></p>
+<p class="p1"><span class="s1">            padding: 15px 20px;</span></p>
+<p class="p1"><span class="s1">            border-radius: 25px;</span></p>
+<p class="p1"><span class="s1">            text-decoration: none;</span></p>
+<p class="p1"><span class="s1">            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);</span></p>
+<p class="p1"><span class="s1">            border: 1px solid #f0f0f0;</span></p>
+<p class="p1"><span class="s1">            transition: transform 0.2s, box-shadow 0.2s;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .link-item:hover {</span></p>
+<p class="p1"><span class="s1">            transform: translateY(-2px);</span></p>
+<p class="p1"><span class="s1">            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Icono Izquierdo */</span></p>
+<p class="p1"><span class="s1">        .icon-left {</span></p>
+<p class="p1"><span class="s1">            background-color: #0b409c;</span></p>
+<p class="p1"><span class="s1">            color: white;</span></p>
+<p class="p1"><span class="s1">            border-radius: 6px;</span></p>
+<p class="p1"><span class="s1">            width: 24px;</span></p>
+<p class="p1"><span class="s1">            height: 24px;</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            align-items: center;</span></p>
+<p class="p1"><span class="s1">            justify-content: center;</span></p>
+<p class="p1"><span class="s1">            font-size: 12px;</span></p>
+<p class="p1"><span class="s1">            font-weight: bold;</span></p>
+<p class="p1"><span class="s1">            flex-shrink: 0; /* Evita que el círculo se deforme */</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Texto del Link */</span></p>
+<p class="p1"><span class="s1">        .link-text {</span></p>
+<p class="p1"><span class="s1">            flex-grow: 1;</span></p>
+<p class="p1"><span class="s1">            text-align: left;</span></p>
+<p class="p1"><span class="s1">            margin-left: 15px;</span></p>
+<p class="p1"><span class="s1">            color: #72a182; /* Verde suave */</span></p>
+<p class="p1"><span class="s1">            font-size: 15px;</span></p>
+<p class="p1"><span class="s1">            font-weight: 500;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        /* Flecha Derecha */</span></p>
+<p class="p1"><span class="s1">        .arrow-right {</span></p>
+<p class="p1"><span class="s1">            color: #72a182;</span></p>
+<p class="p1"><span class="s1">            font-size: 18px;</span></p>
+<p class="p1"><span class="s1">            font-weight: bold;</span></p>
+<p class="p1"><span class="s1">            flex-shrink: 0; /* Evita que la flecha se comprima */</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">    &lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;div class="card-container"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;div class="header"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="logo-container"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;img class="logo-placeholder" src="https://via.placeholder.com/80x40?text=LOGO" alt="Logo Dalet"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;div class="content"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;h1&gt;Tutoriales DALET&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;p class="subtitle"&gt;Dudas y soluciones rápidas&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;nav class="links-list" id="dynamic-links"&gt;&lt;/nav&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"> &lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// --- CONFIGURACIÓN DE LINKS DINÁMICOS ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const misLinks = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Abrir Dalet Galaxy", url: "https://youtu.be/BuFsfSFTZRg" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Abrir Dalet Web", url: "https://youtu.be/3b65U5_kdiY" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Crear evento y OT en Dalet Web", url: "https://youtu.be/kcy6H-xE-wU" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Crear evento con OT y BIN en Dalet Galaxy", url: "https://youtu.be/44pQQ4Ia8tM" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Crear una historia en el Dalet Galaxy", url: "https://youtu.be/66XMXgMXego" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Escribir guión básico en el Dalet Galaxy", url: "https://youtu.be/hs3KB83TA7c" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Ingestar con clip bin", url: "https://youtu.be/UF1JpmK2x-o" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Editar con Clipbin", url: "https://youtu.be/RW4xaEZqmlk" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Renderear a Place Holder en Historias", url: "https://youtu.be/LJEDukoMnyE" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Abrir y seleccionar eventos en Dalet Galaxy", url: "https://youtu.be/Kqphvc4jfII" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Ver información del evento e historias realizadas en Galaxy", url: "https://youtu.be/BqnWnhMD9Js" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Hacer un guion", url: "https://youtu.be/dcigqLVeXvQ" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Cortar en Trimmer y pegar en News Editor", url: "https://youtu.be/vx7h3Rt6tH4" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Realizar y ajustar transiciones", url: "https://youtu.be/OJ58Be19cqU" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Insertar y ajustar infografías", url: "https://youtu.be/yAMsIolfHOI" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ texto: "Insertar y ajustar subtitulos", url: "https://youtu.be/3awlpAob2kc" }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function cargarLinks() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const contenedor = document.getElementById('dynamic-links');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (!contenedor) return;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const fragmento = document.createDocumentFragment();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>misLinks.forEach(link =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const a = document.createElement('a');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>a.href = link.url;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>a.className = 'link-item';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>a.target = '_blank';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>a.rel = 'noopener noreferrer';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>a.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="icon-left" aria-hidden="true"&gt;D&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="link-text"&gt;${link.texto}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="arrow-right" aria-hidden="true"&gt;➔&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>fragmento.appendChild(a);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>contenedor.appendChild(fragmento);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if (document.readyState === 'loading') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.addEventListener('DOMContentLoaded', cargarLinks);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cargarLinks();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;  <span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1"></span><br></p>
+</body>
+</html>
